@@ -466,34 +466,34 @@ https://github.com/nodeca/pako/blob/main/LICENSE
  
             <!-- Tab Navigation Bar -->
             <div class="header-tabs">
-                <button id="tabBtnGeo" onclick="switchTab('geographic')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 text-slate-600 border-transparent">
+                <button id="tabBtnGeo" onclick="switchTab('geographic')" class="tab-btn header-tab is-active px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2">
                     <i class="fa-solid fa-building-columns"></i>
                     <span>هیأت علمی جغرافیایی (شماره ۲)</span>
                     <span id="badgeCountGeo" class="tab-badge">۶۱</span>
                 </button>
  
-                <button id="tabBtnTreat" onclick="switchTab('treatment')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 text-slate-600 border-transparent">
+                <button id="tabBtnTreat" onclick="switchTab('treatment')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2">
                     <i class="fa-solid fa-hospital-user"></i>
                     <span>تمام وقت درمانی (شماره ۱)</span>
                     <span id="badgeCountTreat" class="tab-badge">۲۵۷</span>
                 </button>
  
-                <button id="tabBtnReports" onclick="switchTab('reports')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 is-active bg-teal-50 text-teal-700 border-teal-200 shadow-xs">
+                <button id="tabBtnReports" onclick="switchTab('reports')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2">
                     <i class="fa-solid fa-file-export"></i>
                     <span>گزارش‌گیری (PDF / Excel)</span>
                 </button>
  
-                <button id="tabBtnStats" onclick="switchTab('stats')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 text-slate-600 border-transparent">
+                <button id="tabBtnStats" onclick="switchTab('stats')" class="tab-btn header-tab px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2">
                     <i class="fa-solid fa-chart-pie"></i>
                     <span>داشبورد آماری و نمودارها</span>
                 </button>
  
-                <button id="tabBtnUsers" onclick="switchTab('users')" class="tab-btn header-tab admin-only px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 text-slate-600 border-transparent">
+                <button id="tabBtnUsers" onclick="switchTab('users')" class="tab-btn header-tab admin-only px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2">
                     <i class="fa-solid fa-users-gear"></i>
                     <span>مدیریت کاربران شهرستان‌ها</span>
                 </button>
  
-                <button id="tabBtnAudit" onclick="switchTab('audit')" class="tab-btn header-tab admin-only px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 text-slate-600 border-transparent">
+                <button id="tabBtnAudit" onclick="switchTab('audit')" class="tab-btn header-tab admin-only px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2">
                     <i class="fa-solid fa-shield-halved"></i>
                     <span>لاگ امنیتی رویدادها</span>
                 </button>
@@ -564,7 +564,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         </div>
 
         <!-- DOCTORS LIST VIEW (Geographic & Treatment) -->
-        <section id="viewDoctors" class="space-y-4 hidden">
+        <section id="viewDoctors" class="space-y-4">
             <!-- Toolbar: Search, Filters & Action Buttons -->
             <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs no-print space-y-3">
                 <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
@@ -624,7 +624,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 pt-2 border-t border-slate-100 text-xs">
                     <!-- Specialty Filter -->
                     <div>
-                        <select id="filterSpecialty" onchange="handleSearchFilter()" class="w-full py-1.5 px-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-700 focus:outline-none focus:border-teal-500"><option value="">همه رشته‌های تخصصی</option><option value="ENT">ENT</option><option value="آسیب شناسی">آسیب شناسی</option><option value="ارتوپدی">ارتوپدی</option><option value="اورولوژی">اورولوژی</option><option value="بیماریهای مغز واعصاب">بیماریهای مغز واعصاب</option><option value="بیهوشی">بیهوشی</option><option value="جراح عمومی">جراح عمومی</option><option value="جراحی دهان،فک وصورت">جراحی دهان،فک وصورت</option><option value="جراحی عمومی">جراحی عمومی</option><option value="جراحی مغز و اعصاب">جراحی مغز و اعصاب</option><option value="جراحی کلیه و مجاری ادراری و تناسلی">جراحی کلیه و مجاری ادراری و تناسلی</option><option value="داخلی">داخلی</option><option value="رادیوانکولوژی">رادیوانکولوژی</option><option value="رادیوتراپی">رادیوتراپی</option><option value="رادیولوژی">رادیولوژی</option><option value="روانپزشکی">روانپزشکی</option><option value="زنان و زایمان">زنان و زایمان</option><option value="زنان وزایمان">زنان وزایمان</option><option value="طب اورژانس">طب اورژانس</option><option value="طب فیزیکی وتوانبخشی">طب فیزیکی وتوانبخشی</option><option value="عفونی">عفونی</option><option value="فلوشیپ اینترونشن قلب">فلوشیپ اینترونشن قلب</option><option value="فلوشیپ نازایی">فلوشیپ نازایی</option><option value="فوق تخصص جراحی قلب وعروق">فوق تخصص جراحی قلب وعروق</option><option value="فوق تخصص جراحی پلاستیک">فوق تخصص جراحی پلاستیک</option><option value="فوق تخصص ریه کودکان">فوق تخصص ریه کودکان</option><option value="فوق تخصص نفرولوژی کودکان">فوق تخصص نفرولوژی کودکان</option><option value="فوق تخصص نوزادان">فوق تخصص نوزادان</option><option value="فوق تخصص گوارش وکبد بالغین">فوق تخصص گوارش وکبد بالغین</option><option value="قلب و عروق">قلب و عروق</option><option value="مراقبت های ویژه کودکان">مراقبت های ویژه کودکان</option><option value="نورولوژی">نورولوژی</option><option value="پاتولوژی">پاتولوژی</option><option value="پزشکی هسته ای">پزشکی هسته ای</option><option value="پوست">پوست</option><option value="چشم">چشم</option><option value="چشم پزشکی">چشم پزشکی</option><option value="کودکان">کودکان</option><option value="گوش وحلق وبینی">گوش وحلق وبینی</option></select>
+                        <select id="filterSpecialty" onchange="handleSearchFilter()" class="w-full py-1.5 px-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-700 focus:outline-none focus:border-teal-500"><option value="">همه رشته‌های تخصصی</option><option value="ph.d روانشناسی بالینی">ph.d روانشناسی بالینی</option><option value="آسیب شناسی">آسیب شناسی</option><option value="ارتوپدی">ارتوپدی</option><option value="بیماریهای عفونی">بیماریهای عفونی</option><option value="بیهوشی">بیهوشی</option><option value="جراح مغزو اعصاب">جراح مغزو اعصاب</option><option value="جراحی عمومی">جراحی عمومی</option><option value="جراحی فک وصورت">جراحی فک وصورت</option><option value="داخلی">داخلی</option><option value="رادیوانکولوژی">رادیوانکولوژی</option><option value="رادیوتراپی">رادیوتراپی</option><option value="رادیولوژی">رادیولوژی</option><option value="روانشناسی بالینی">روانشناسی بالینی</option><option value="روانپزشکی">روانپزشکی</option><option value="طب اورژانس">طب اورژانس</option><option value="علوم سلولی کاربردیph.d">علوم سلولی کاربردیph.d</option><option value="فلوشیپ اندویورولوژی">فلوشیپ اندویورولوژی</option><option value="فلوشیپ اکوکاردیوگرافی">فلوشیپ اکوکاردیوگرافی</option><option value="فلوشیپ سایکوسوماتیک">فلوشیپ سایکوسوماتیک</option><option value="فلوشیپ سوختگی">فلوشیپ سوختگی</option><option value="فوق تخصص بیماریهای مغزواعصاب کودکان">فوق تخصص بیماریهای مغزواعصاب کودکان</option><option value="فوق تخصص توراکس">فوق تخصص توراکس</option><option value="فوق تخصص جراحی عروق">فوق تخصص جراحی عروق</option><option value="فوق تخصص جراحی قلب وعروق">فوق تخصص جراحی قلب وعروق</option><option value="فوق تخصص خون و انکولوژی">فوق تخصص خون و انکولوژی</option><option value="فوق تخصص خون وسرطان کودکان">فوق تخصص خون وسرطان کودکان</option><option value="فوق تخصص روماتولوژی">فوق تخصص روماتولوژی</option><option value="فوق تخصص ریه بالغین">فوق تخصص ریه بالغین</option><option value="فوق تخصص مراقبت های ویژه">فوق تخصص مراقبت های ویژه</option><option value="فوق تخصص مراقبتهای ویژه( ICU)">فوق تخصص مراقبتهای ویژه( ICU)</option><option value="فوق تخصص نفرولوژِی بالغین">فوق تخصص نفرولوژِی بالغین</option><option value="فوق تخصص نفرولوژی بزرگسالان">فوق تخصص نفرولوژی بزرگسالان</option><option value="فوق تخصص نوزادان">فوق تخصص نوزادان</option><option value="فوق تخصص هماتولوژی وانکولوژی بزرگسالان">فوق تخصص هماتولوژی وانکولوژی بزرگسالان</option><option value="فوق تخصص گوارش وکبد بالغین">فوق تخصص گوارش وکبد بالغین</option><option value="فوق نفرولوژی">فوق نفرولوژی</option><option value="فیزیک پزشکی ph.d">فیزیک پزشکی ph.d</option><option value="قلب وعروق">قلب وعروق</option><option value="متخصص بیهوشی فلوشیپ درد">متخصص بیهوشی فلوشیپ درد</option><option value="نورولوژی">نورولوژی</option><option value="چشم">چشم</option><option value="کودکان">کودکان</option><option value="گوش و حلق وبینی">گوش و حلق وبینی</option></select>
                     </div>
 
                     <!-- City Filter (for Treatment) -->
@@ -644,7 +644,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                     </div>
 
                     <!-- Academic Rank Filter (for Geo) -->
-                    <div id="rankFilterContainer" style="display: none;">
+                    <div id="rankFilterContainer">
                         <select id="filterRank" onchange="handleSearchFilter()" class="w-full py-1.5 px-2 bg-slate-50 border border-slate-200 rounded-lg text-slate-700 focus:outline-none focus:border-teal-500"><option value="">همه مرتبه‌های علمی</option><option value="استاد">استاد</option><option value="استادیار">استادیار</option><option value="دانشیار">دانشیار</option></select>
                     </div>
                 </div>
@@ -655,11 +655,11 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                 <!-- Table Header Banner (Visible in Print) -->
                 <div class="p-4 border-b border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-2 bg-slate-50/50">
                     <div>
-                        <h2 id="tableTitle" class="text-sm sm:text-base font-black text-slate-800">لیست مشخصات پزشکان تمام وقت درمانی شاغل در مراکز درمانی (شماره ۱)</h2>
+                        <h2 id="tableTitle" class="text-sm sm:text-base font-black text-slate-800">لیست مشخصات پزشکان عضو هیأت علمی تمام وقت جغرافیایی</h2>
                         <p id="tableSubtitle" class="text-xs text-slate-500 mt-0.5">معاونت درمان دانشگاه علوم پزشکی کردستان</p>
                     </div>
                     <div class="text-xs text-slate-500 flex items-center gap-3">
-                        <span>تعداد نمایش داده شده: <strong id="tableFilteredCount" class="text-teal-700 font-bold">۲۵۷</strong></span>
+                        <span>تعداد نمایش داده شده: <strong id="tableFilteredCount" class="text-teal-700 font-bold">۶۱</strong></span>
                         <span class="text-slate-300">|</span>
                         <span>مجموع کل: <strong id="tableTotalCount" class="text-slate-800 font-bold">۶۱</strong></span>
                     </div>
@@ -724,7 +724,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
         <!-- DASHBOARD STATS VIEW -->
         <!-- SECTION: گزارش‌گیری -->
-        <section id="viewReports" class="space-y-6">
+        <section id="viewReports" class="hidden space-y-6">
             <!-- نوار ابزار تنظیم ترتیب گزارش‌ها -->
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-3">
                 <div class="flex items-center gap-2">
@@ -734,21 +734,21 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                     <div>
                         <div class="text-xs font-bold text-slate-800">ترتیب خروجی گزارش‌ها (Excel و PDF):</div>
                         <div class="text-[11px] text-slate-500">
-                            وضعیت فعال: <span id="reportSortLabel" class="font-bold text-teal-700">به ترتیب شهرستان</span>
+                            وضعیت فعال: <span id="reportSortLabel" class="font-bold text-teal-700">پیش‌فرض (ردیف)</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="inline-flex p-1 bg-slate-100 rounded-xl gap-1 shrink-0 text-xs font-bold">
-                    <button id="sortBtnDefault" type="button" onclick="setReportSort('default')" class="px-3 py-1.5 rounded-lg transition-all flex items-center gap-1.5 text-slate-500" aria-pressed="false">
+                    <button id="sortBtnDefault" type="button" onclick="setReportSort('default')" class="px-3 py-1.5 rounded-lg bg-white text-teal-700 shadow-xs transition-all flex items-center gap-1.5">
                         <i class="fa-solid fa-list-ol"></i>
                         <span>پیش‌فرض</span>
                     </button>
-                    <button id="sortBtnCity" type="button" onclick="setReportSort('city')" class="px-3 py-1.5 rounded-lg hover:text-slate-800 transition-all flex items-center gap-1.5 bg-white text-teal-700 shadow-xs" title="مرتب‌سازی بر اساس شهرستان (پزشک دارای دو شهر در هر دو شهر درج می‌شود)" aria-pressed="true">
+                    <button id="sortBtnCity" type="button" onclick="setReportSort('city')" class="px-3 py-1.5 rounded-lg text-slate-500 hover:text-slate-800 transition-all flex items-center gap-1.5" title="مرتب‌سازی بر اساس شهرستان (پزشک دارای دو شهر در هر دو شهر درج می‌شود)">
                         <i class="fa-solid fa-city"></i>
                         <span>به ترتیب شهرستان</span>
                     </button>
-                    <button id="sortBtnSpecialty" type="button" onclick="setReportSort('specialty')" class="px-3 py-1.5 rounded-lg text-slate-500 hover:text-slate-800 transition-all flex items-center gap-1.5" title="مرتب‌سازی الفبایی بر اساس رشته تخصصی" aria-pressed="false">
+                    <button id="sortBtnSpecialty" type="button" onclick="setReportSort('specialty')" class="px-3 py-1.5 rounded-lg text-slate-500 hover:text-slate-800 transition-all flex items-center gap-1.5" title="مرتب‌سازی الفبایی بر اساس رشته تخصصی">
                         <i class="fa-solid fa-stethoscope"></i>
                         <span>به ترتیب رشته تخصصی</span>
                     </button>
@@ -756,7 +756,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
             </div>
 
             <!-- پیام یادآوری حالت شهرستان -->
-            <div id="reportCityNote" style="" class="bg-teal-50 border border-teal-200 text-teal-900 rounded-xl p-3 text-xs flex items-center gap-2">
+            <div id="reportCityNote" style="display:none;" class="bg-teal-50 border border-teal-200 text-teal-900 rounded-xl p-3 text-xs flex items-center gap-2">
                 <i class="fa-solid fa-circle-check text-teal-600 text-sm shrink-0"></i>
                 <span><b>حالت «به ترتیب شهرستان» فعال است:</b> پزشکانی که برای آن‌ها شهرستان دوم ثبت شده است، در خروجی‌های اکسل و PDF در <b>هر دو شهرستان</b> با یک ردیف مجزا درج شده و گزارش بر اساس نام شهرستان مرتب شده است.</span>
             </div>
@@ -775,8 +775,8 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                         </p>
                     </div>
                     <div class="text-xs bg-white/10 border border-white/20 p-3 rounded-xl backdrop-blur-xs text-right space-y-1">
-                        <div><i class="fa-solid fa-calendar-day ml-1"></i> <span id="reportsDateSpan">تاریخ گزارش: ۱۴۰۵/۰۹/۱۶</span></div>
-                        <div><i class="fa-solid fa-user-shield ml-1"></i> <span id="reportsUserSpan">کاربر: مدیر ارشد سامانه (معاونت درمان)</span></div>
+                        <div><i class="fa-solid fa-calendar-day ml-1"></i> <span id="reportsDateSpan">تاریخ روز</span></div>
+                        <div><i class="fa-solid fa-user-shield ml-1"></i> <span id="reportsUserSpan">کاربر فعال</span></div>
                         <div class="text-teal-200 text-[11px]"><i class="fa-solid fa-circle-check ml-1"></i> هر دو فرمت اکسل و PDF رسمی</div>
                     </div>
                 </div>
@@ -800,7 +800,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                             </div>
                             <div class="text-right">
                                 <span class="text-xs text-slate-400 block">تعداد کل</span>
-                                <span id="repCount_treatment" class="text-lg font-black text-teal-700">۲۷۵</span>
+                                <span id="repCount_treatment" class="text-lg font-black text-teal-700">۰</span>
                             </div>
                         </div>
                         <p class="text-xs text-slate-500 mt-3 leading-relaxed">
@@ -835,7 +835,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                             </div>
                             <div class="text-right">
                                 <span class="text-xs text-slate-400 block">تعداد کل</span>
-                                <span id="repCount_geographic" class="text-lg font-black text-indigo-700">۶۱</span>
+                                <span id="repCount_geographic" class="text-lg font-black text-indigo-700">۰</span>
                             </div>
                         </div>
                         <p class="text-xs text-slate-500 mt-3 leading-relaxed">
@@ -870,7 +870,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                             </div>
                             <div class="text-right">
                                 <span class="text-xs text-slate-400 block">تعداد خارج‌شده</span>
-                                <span id="repCount_exited" class="text-lg font-black text-amber-700">۲۸</span>
+                                <span id="repCount_exited" class="text-lg font-black text-amber-700">۰</span>
                             </div>
                         </div>
                         <p class="text-xs text-slate-500 mt-3 leading-relaxed">
@@ -905,7 +905,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                             </div>
                             <div class="text-right">
                                 <span class="text-xs text-slate-400 block">تعداد حذف‌شده</span>
-                                <span id="repCount_deleted" class="text-lg font-black text-rose-700">۲۰</span>
+                                <span id="repCount_deleted" class="text-lg font-black text-rose-700">۰</span>
                             </div>
                         </div>
                         <p class="text-xs text-slate-500 mt-3 leading-relaxed">
@@ -1001,7 +1001,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         </section>
 
         <!-- USER MANAGEMENT VIEW (Admin Only) -->
-        <section id="viewUsers" class="space-y-4 admin-only hidden">
+        <section id="viewUsers" class="space-y-4 admin-only">
             <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-3">
                 <div>
                     <h2 class="text-base font-bold text-slate-800">مدیریت کاربران و دسترسی‌های شهرستان‌ها</h2>
@@ -1035,7 +1035,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         </section>
 
         <!-- AUDIT LOGS VIEW (Admin Only) -->
-        <section id="viewAudit" class="space-y-4 admin-only hidden">
+        <section id="viewAudit" class="space-y-4 admin-only">
             <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs flex items-center justify-between">
                 <div>
                     <h2 class="text-base font-bold text-slate-800">گزارش رویدادها و لاگ‌های امنیتی سامانه</h2>
@@ -1282,7 +1282,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
                     <div>
                         <label class="block font-bold text-slate-700 mb-1">رشته تخصصی <span class="text-rose-500">*</span></label>
                         <input list="specialtiesList" id="docSpecialty" required="" placeholder="انتخاب یا تایپ تخصص..." class="w-full p-2 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-teal-500">
-                        <datalist id="specialtiesList"><option value="ENT"></option><option value="آسیب شناسی"></option><option value="ارتوپدی"></option><option value="اورولوژی"></option><option value="بیماریهای مغز واعصاب"></option><option value="بیهوشی"></option><option value="جراح عمومی"></option><option value="جراحی دهان،فک وصورت"></option><option value="جراحی عمومی"></option><option value="جراحی مغز و اعصاب"></option><option value="جراحی کلیه و مجاری ادراری و تناسلی"></option><option value="داخلی"></option><option value="رادیوانکولوژی"></option><option value="رادیوتراپی"></option><option value="رادیولوژی"></option><option value="روانپزشکی"></option><option value="زنان و زایمان"></option><option value="زنان وزایمان"></option><option value="طب اورژانس"></option><option value="طب فیزیکی وتوانبخشی"></option><option value="عفونی"></option><option value="فلوشیپ اینترونشن قلب"></option><option value="فلوشیپ نازایی"></option><option value="فوق تخصص جراحی قلب وعروق"></option><option value="فوق تخصص جراحی پلاستیک"></option><option value="فوق تخصص ریه کودکان"></option><option value="فوق تخصص نفرولوژی کودکان"></option><option value="فوق تخصص نوزادان"></option><option value="فوق تخصص گوارش وکبد بالغین"></option><option value="قلب و عروق"></option><option value="مراقبت های ویژه کودکان"></option><option value="نورولوژی"></option><option value="پاتولوژی"></option><option value="پزشکی هسته ای"></option><option value="پوست"></option><option value="چشم"></option><option value="چشم پزشکی"></option><option value="کودکان"></option><option value="گوش وحلق وبینی"></option></datalist>
+                        <datalist id="specialtiesList"><option value="ph.d روانشناسی بالینی"></option><option value="آسیب شناسی"></option><option value="ارتوپدی"></option><option value="بیماریهای عفونی"></option><option value="بیهوشی"></option><option value="جراح مغزو اعصاب"></option><option value="جراحی عمومی"></option><option value="جراحی فک وصورت"></option><option value="داخلی"></option><option value="رادیوانکولوژی"></option><option value="رادیوتراپی"></option><option value="رادیولوژی"></option><option value="روانشناسی بالینی"></option><option value="روانپزشکی"></option><option value="طب اورژانس"></option><option value="علوم سلولی کاربردیph.d"></option><option value="فلوشیپ اندویورولوژی"></option><option value="فلوشیپ اکوکاردیوگرافی"></option><option value="فلوشیپ سایکوسوماتیک"></option><option value="فلوشیپ سوختگی"></option><option value="فوق تخصص بیماریهای مغزواعصاب کودکان"></option><option value="فوق تخصص توراکس"></option><option value="فوق تخصص جراحی عروق"></option><option value="فوق تخصص جراحی قلب وعروق"></option><option value="فوق تخصص خون و انکولوژی"></option><option value="فوق تخصص خون وسرطان کودکان"></option><option value="فوق تخصص روماتولوژی"></option><option value="فوق تخصص ریه بالغین"></option><option value="فوق تخصص مراقبت های ویژه"></option><option value="فوق تخصص مراقبتهای ویژه( ICU)"></option><option value="فوق تخصص نفرولوژِی بالغین"></option><option value="فوق تخصص نفرولوژی بزرگسالان"></option><option value="فوق تخصص نوزادان"></option><option value="فوق تخصص هماتولوژی وانکولوژی بزرگسالان"></option><option value="فوق تخصص گوارش وکبد بالغین"></option><option value="فوق نفرولوژی"></option><option value="فیزیک پزشکی ph.d"></option><option value="قلب وعروق"></option><option value="متخصص بیهوشی فلوشیپ درد"></option><option value="نورولوژی"></option><option value="چشم"></option><option value="کودکان"></option><option value="گوش و حلق وبینی"></option></datalist>
                     </div>
 
                     <!-- National ID -->
@@ -1605,7 +1605,7 @@ const SS_AUTH = 'muk_auth_user_v2';
 /* مهر نسخه فایل — در مرحله ساخت تنصیب می‌شود */
 var APP_BUILD_STAMP = 'v8 | 2026-12-07 00:44';
 /* مهر داده‌های داخل فایل — مبنای تشخیص «فایل جدید» از «داده قدیمی مرورگر» */
-var APP_DATA_EPOCH = 'b1796593523399';
+var APP_DATA_EPOCH = 'b1796593872257';
 
 /* ============================ وضعیت برنامه ============================ */
 let currentTab = 'geographic';        // geographic | treatment | stats | users | audit
